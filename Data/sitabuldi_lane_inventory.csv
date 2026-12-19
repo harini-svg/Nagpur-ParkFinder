@@ -1,0 +1,575 @@
+access,bicycle,bridge,foot,highway,junction,lanes,lit,maxspeed,motorcar,name,oneway,ref,sidewalk,surface,tunnel,visible,id,timestamp,version,tags,osm_type,length,length_m,lane_id,road_name,road_class,legal_status,parking_status,availability_status,parking_capacity,vehicle_support,historical_data_status,last_verified,data_source
+,,,,tertiary,,,,,,,,,,,,True,27110324,0,14,,way,598.0,598.67,lane_27110324,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27110391,0,27,,way,653.0,654.0,lane_27110391,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27110546,0,9,,way,636.0,637.13,lane_27110546,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27110561,0,10,,way,619.0,619.71,lane_27110561,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27110662,0,8,,way,875.0,871.98,lane_27110662,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27110756,0,4,,way,886.0,883.07,lane_27110756,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27110772,0,4,,way,955.0,951.24,lane_27110772,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27110807,0,7,,way,796.0,793.41,lane_27110807,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27110922,0,23,,way,748.0,749.37,lane_27110922,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,27110991,0,8,,way,526.0,526.83,lane_27110991,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27111433,0,22,,way,1122.0,1118.34,lane_27111433,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,27111532,0,6,,way,227.0,227.56,lane_27111532,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,yes,,,,,True,27111537,0,13,,way,426.0,426.5,lane_27111537,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,27210946,0,31,,way,1043.0,1038.86,lane_27210946,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Civil Lines Road,yes,,,,,True,27210960,0,12,,way,502.0,499.8,lane_27210960,Civil Lines Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27210970,0,15,,way,269.0,268.72,lane_27210970,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27210974,0,8,,way,358.0,358.72,lane_27210974,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,27211000,0,11,,way,235.0,234.0,lane_27211000,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,27211025,0,8,,way,111.0,110.65,lane_27211025,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27259767,0,14,,way,660.0,660.51,lane_27259767,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,27259818,0,8,,way,570.0,570.05,lane_27259818,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,2,,,,,,,,asphalt,,True,28088832,0,7,,way,759.0,755.91,lane_28088832,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462025,0,6,,way,71.0,71.18,lane_28462025,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462028,0,5,{'layer': '0'},way,277.0,275.54,lane_28462028,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,Modi Number 1,,,,,,True,28462031,0,8,,way,264.0,262.92,lane_28462031,Modi Number 1,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,Modi Number 2,,,,,,True,28462034,0,6,,way,259.0,257.96,lane_28462034,Modi Number 2,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,Modi Number 3,,,,,,True,28462052,0,4,,way,251.0,250.06,lane_28462052,Modi Number 3,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462055,0,6,,way,268.0,266.95,lane_28462055,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462056,0,10,,way,276.0,275.3,lane_28462056,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,Pakodewala Gali,,,,,,True,28462059,0,6,,way,217.0,217.51,lane_28462059,Pakodewala Gali,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462062,0,4,,way,133.0,132.92,lane_28462062,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462067,0,8,,way,530.0,530.36,lane_28462067,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462071,0,4,,way,463.0,463.14,lane_28462071,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462075,0,3,,way,574.0,571.89,lane_28462075,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,28462080,0,2,,way,337.0,337.45,lane_28462080,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,28463449,0,5,,way,452.0,451.92,lane_28463449,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,29171362,0,5,,way,306.0,306.62,lane_29171362,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,44444603,0,7,{'source': 'Yahoo hires'},way,531.0,529.2,lane_44444603,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,44444618,0,7,"{'layer': '-1', 'source': 'Yahoo hires'}",way,531.0,531.73,lane_44444618,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,44444681,0,7,,way,125.0,124.07,lane_44444681,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,93465706,0,3,,way,158.0,157.31,lane_93465706,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,93465710,0,15,,way,672.0,672.94,lane_93465710,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,93465714,0,3,,way,58.0,57.99,lane_93465714,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,93465716,0,3,,way,514.0,514.3,lane_93465716,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,93465720,0,4,,way,144.0,143.58,lane_93465720,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,no,,,,,True,93465721,0,9,,way,327.0,326.81,lane_93465721,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818565,0,1,,way,328.0,328.43,lane_148818565,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818568,0,1,,way,311.0,311.56,lane_148818568,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818574,0,2,,way,105.0,105.06,lane_148818574,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818575,0,1,,way,341.0,341.15,lane_148818575,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818587,0,3,,way,456.0,455.06,lane_148818587,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818589,0,1,,way,384.0,382.5,lane_148818589,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,asphalt,,True,148818597,0,4,{'lane_markings': 'no'},way,112.0,112.45,lane_148818597,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818598,0,1,,way,47.0,46.81,lane_148818598,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,148818604,0,1,,way,307.0,305.32,lane_148818604,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,203008999,0,6,,way,114.0,114.66,lane_203008999,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,203009000,0,4,,way,218.0,217.31,lane_203009000,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372065,0,8,,way,644.0,642.31,lane_225372065,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,roundabout,,,,,,yes,,,,,True,225372067,0,3,,way,66.0,65.76,lane_225372067,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372068,0,1,,way,44.0,44.15,lane_225372068,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372069,0,10,{'layer': '-1'},way,644.0,643.66,lane_225372069,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372070,0,2,,way,91.0,91.47,lane_225372070,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372071,0,3,,way,189.0,188.36,lane_225372071,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372072,0,1,,way,68.0,67.97,lane_225372072,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372075,0,1,,way,99.0,98.6,lane_225372075,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Mount Road,yes,,,,,True,225372076,0,10,,way,381.0,381.41,lane_225372076,Mount Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372077,0,1,,way,125.0,124.6,lane_225372077,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,225372078,0,3,,way,419.0,419.52,lane_225372078,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372079,0,1,,way,115.0,115.51,lane_225372079,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372080,0,4,,way,257.0,255.99,lane_225372080,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225372081,0,3,,way,209.0,208.58,lane_225372081,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888741,0,6,,way,352.0,350.35,lane_225888741,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888742,0,4,,way,106.0,105.94,lane_225888742,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,225888743,0,2,,way,65.0,64.96,lane_225888743,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888744,0,3,,way,137.0,136.76,lane_225888744,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888745,0,3,,way,79.0,78.75,lane_225888745,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888746,0,3,,way,120.0,119.96,lane_225888746,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888747,0,4,,way,127.0,126.85,lane_225888747,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888748,0,3,,way,95.0,94.45,lane_225888748,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888749,0,3,,way,114.0,113.38,lane_225888749,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888750,0,3,,way,117.0,116.9,lane_225888750,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,225888751,0,2,,way,177.0,176.8,lane_225888751,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,226089112,0,3,{'layer': '1'},way,140.0,140.7,lane_226089112,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,226089120,0,2,,way,93.0,93.06,lane_226089120,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,226089125,0,2,,way,343.0,343.09,lane_226089125,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,262677207,0,3,,way,135.0,134.07,lane_262677207,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,262677208,0,4,,way,136.0,135.52,lane_262677208,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,262842404,0,3,,way,135.0,134.71,lane_262842404,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988043,0,3,,way,193.0,192.27,lane_305988043,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988044,0,4,,way,355.0,354.25,lane_305988044,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988057,0,4,,way,118.0,118.11,lane_305988057,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988065,0,4,,way,188.0,188.31,lane_305988065,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988067,0,3,,way,337.0,335.59,lane_305988067,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988068,0,2,,way,255.0,253.53,lane_305988068,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988070,0,2,,way,102.0,101.8,lane_305988070,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,305988072,0,3,,way,304.0,303.41,lane_305988072,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,yes,,tertiary,,,,,,,yes,,,,,True,311295607,0,2,{'layer': '1'},way,20.0,19.71,lane_311295607,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,yes,,tertiary,,,,,,,,,,,,True,311295609,0,3,{'layer': '1'},way,25.0,25.35,lane_311295609,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,311295626,0,5,,way,459.0,457.27,lane_311295626,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823329,0,4,,way,134.0,134.07,lane_313823329,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823341,0,3,,way,121.0,120.71,lane_313823341,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823353,0,2,,way,67.0,67.09,lane_313823353,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823372,0,2,,way,62.0,61.47,lane_313823372,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823403,0,3,,way,396.0,395.44,lane_313823403,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823412,0,6,,way,631.0,632.12,lane_313823412,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823413,0,2,,way,134.0,134.11,lane_313823413,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,313823417,0,2,,way,105.0,104.57,lane_313823417,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,314123084,0,19,,way,1936.0,1939.02,lane_314123084,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314128747,0,1,,way,65.0,65.12,lane_314128747,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314128761,0,2,,way,70.0,69.78,lane_314128761,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314128765,0,1,,way,63.0,63.1,lane_314128765,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314128772,0,2,,way,458.0,457.83,lane_314128772,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314128777,0,2,,way,60.0,60.13,lane_314128777,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314131147,0,4,,way,415.0,413.31,lane_314131147,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,314142183,0,6,,way,45.0,45.14,lane_314142183,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,314142186,0,4,,way,49.0,49.28,lane_314142186,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314142193,0,8,,way,600.0,597.96,lane_314142193,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314142201,0,1,,way,203.0,202.88,lane_314142201,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314142213,0,2,,way,119.0,119.51,lane_314142213,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314142220,0,5,,way,103.0,102.37,lane_314142220,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314142224,0,7,,way,198.0,196.91,lane_314142224,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,314142228,0,2,,way,55.0,54.88,lane_314142228,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314566781,0,2,,way,216.0,215.86,lane_314566781,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314566784,0,3,,way,99.0,98.94,lane_314566784,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314566786,0,1,,way,111.0,111.42,lane_314566786,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314566788,0,4,,way,312.0,312.71,lane_314566788,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,314720401,0,7,,way,336.0,334.33,lane_314720401,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314720403,0,3,,way,291.0,290.43,lane_314720403,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314720405,0,2,,way,118.0,118.21,lane_314720405,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314720406,0,3,,way,461.0,460.89,lane_314720406,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314720409,0,2,,way,142.0,142.21,lane_314720409,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314720417,0,4,,way,276.0,275.83,lane_314720417,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314809248,0,3,,way,275.0,274.61,lane_314809248,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314809251,0,3,,way,73.0,73.1,lane_314809251,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314809254,0,2,,way,417.0,416.52,lane_314809254,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,314809258,0,3,,way,162.0,161.41,lane_314809258,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,322015750,0,4,,way,283.0,282.53,lane_322015750,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450419,0,7,,way,197.0,196.4,lane_371450419,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450425,0,7,,way,313.0,312.91,lane_371450425,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450426,0,1,,way,78.0,77.74,lane_371450426,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450427,0,15,,way,727.0,727.7,lane_371450427,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450428,0,5,,way,219.0,218.81,lane_371450428,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450429,0,1,,way,64.0,64.23,lane_371450429,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450431,0,2,,way,144.0,143.96,lane_371450431,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371450432,0,1,,way,192.0,192.25,lane_371450432,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371463982,0,3,,way,215.0,214.74,lane_371463982,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371463983,0,4,,way,184.0,183.24,lane_371463983,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371463988,0,2,,way,195.0,195.17,lane_371463988,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371463991,0,5,,way,185.0,184.6,lane_371463991,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371463993,0,5,,way,289.0,289.09,lane_371463993,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371463995,0,3,,way,281.0,281.17,lane_371463995,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464000,0,5,,way,300.0,299.85,lane_371464000,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464002,0,3,,way,207.0,205.97,lane_371464002,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464004,0,6,,way,348.0,348.05,lane_371464004,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464006,0,9,,way,343.0,342.91,lane_371464006,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464009,0,4,,way,226.0,224.84,lane_371464009,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464013,0,4,,way,386.0,385.98,lane_371464013,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464022,0,5,,way,156.0,156.24,lane_371464022,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464024,0,4,,way,296.0,295.73,lane_371464024,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464025,0,4,,way,49.0,48.72,lane_371464025,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464026,0,3,,way,352.0,350.1,lane_371464026,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464027,0,12,,way,561.0,562.07,lane_371464027,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464028,0,5,,way,488.0,487.11,lane_371464028,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464029,0,7,,way,655.0,655.87,lane_371464029,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464030,0,13,,way,595.0,595.18,lane_371464030,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464032,0,4,,way,33.0,32.75,lane_371464032,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464033,0,1,,way,70.0,69.37,lane_371464033,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464039,0,2,,way,85.0,84.31,lane_371464039,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464040,0,4,,way,33.0,32.48,lane_371464040,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464044,0,8,,way,327.0,326.62,lane_371464044,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464048,0,1,,way,112.0,111.96,lane_371464048,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464049,0,1,,way,102.0,102.22,lane_371464049,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464050,0,1,,way,174.0,173.8,lane_371464050,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464051,0,1,,way,90.0,89.57,lane_371464051,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464057,0,3,,way,137.0,136.85,lane_371464057,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464058,0,1,,way,111.0,110.74,lane_371464058,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464061,0,4,,way,74.0,73.47,lane_371464061,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464067,0,2,,way,280.0,279.27,lane_371464067,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464069,0,3,,way,96.0,96.18,lane_371464069,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464074,0,3,,way,56.0,55.66,lane_371464074,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464076,0,5,,way,170.0,170.19,lane_371464076,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464078,0,2,,way,140.0,139.24,lane_371464078,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464079,0,1,,way,220.0,219.09,lane_371464079,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464083,0,2,,way,159.0,158.89,lane_371464083,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464085,0,6,,way,125.0,125.36,lane_371464085,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464087,0,4,,way,104.0,103.21,lane_371464087,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464088,0,3,,way,196.0,196.03,lane_371464088,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464090,0,2,,way,117.0,117.31,lane_371464090,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,Chudi Gali,,,,,,True,371464092,0,5,{'name:hi': 'चूड़ी गली'},way,134.0,134.2,lane_371464092,Chudi Gali,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464094,0,3,,way,220.0,219.91,lane_371464094,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464096,0,2,,way,280.0,278.84,lane_371464096,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464097,0,2,,way,88.0,88.35,lane_371464097,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464099,0,1,,way,146.0,146.19,lane_371464099,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464101,0,4,,way,314.0,313.28,lane_371464101,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464103,0,5,,way,393.0,393.46,lane_371464103,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464105,0,4,,way,332.0,332.7,lane_371464105,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464109,0,3,,way,194.0,193.57,lane_371464109,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464112,0,4,,way,100.0,100.06,lane_371464112,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464114,0,5,,way,247.0,247.05,lane_371464114,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464116,0,1,,way,166.0,165.28,lane_371464116,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464117,0,3,,way,101.0,101.22,lane_371464117,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464118,0,5,,way,92.0,91.73,lane_371464118,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464120,0,7,,way,297.0,296.88,lane_371464120,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464121,0,8,,way,285.0,284.93,lane_371464121,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464122,0,5,,way,164.0,163.26,lane_371464122,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464123,0,2,,way,221.0,220.71,lane_371464123,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371464124,0,6,,way,243.0,243.19,lane_371464124,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699777,0,2,,way,44.0,44.25,lane_371699777,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699783,0,2,,way,75.0,74.48,lane_371699783,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699785,0,4,,way,87.0,86.63,lane_371699785,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699787,0,1,,way,78.0,77.77,lane_371699787,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699788,0,4,,way,106.0,106.19,lane_371699788,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,Dadasaheb Karnewar Road,,,,,,True,371699794,0,2,,way,108.0,107.4,lane_371699794,Dadasaheb Karnewar Road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699797,0,3,,way,102.0,101.83,lane_371699797,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699798,0,3,,way,154.0,153.35,lane_371699798,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699801,0,2,,way,133.0,133.23,lane_371699801,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699802,0,3,,way,66.0,66.35,lane_371699802,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699804,0,2,,way,89.0,89.01,lane_371699804,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699805,0,2,,way,130.0,129.97,lane_371699805,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699810,0,3,,way,62.0,62.12,lane_371699810,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699813,0,1,,way,67.0,66.86,lane_371699813,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699814,0,4,,way,168.0,168.17,lane_371699814,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699817,0,2,,way,127.0,126.18,lane_371699817,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699820,0,3,,way,90.0,90.15,lane_371699820,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699833,0,3,,way,92.0,92.11,lane_371699833,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699837,0,3,,way,227.0,226.74,lane_371699837,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699838,0,1,,way,216.0,215.59,lane_371699838,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699841,0,1,,way,107.0,107.14,lane_371699841,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699842,0,3,,way,283.0,281.85,lane_371699842,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699844,0,3,,way,228.0,227.57,lane_371699844,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371699845,0,6,,way,150.0,149.95,lane_371699845,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371840482,0,6,,way,124.0,123.54,lane_371840482,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993668,0,1,,way,136.0,136.06,lane_371993668,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993671,0,1,,way,81.0,80.92,lane_371993671,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993673,0,1,,way,69.0,69.52,lane_371993673,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993680,0,1,,way,94.0,93.27,lane_371993680,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993682,0,1,,way,104.0,103.18,lane_371993682,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993685,0,2,,way,131.0,130.23,lane_371993685,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993690,0,1,,way,67.0,67.59,lane_371993690,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993693,0,3,,way,138.0,137.35,lane_371993693,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,asphalt,,True,371993697,0,3,{'lane_markings': 'no'},way,164.0,164.09,lane_371993697,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993700,0,1,,way,46.0,46.05,lane_371993700,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993701,0,2,,way,67.0,66.5,lane_371993701,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993703,0,1,,way,55.0,54.82,lane_371993703,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993707,0,1,,way,92.0,91.66,lane_371993707,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993714,0,1,,way,83.0,82.72,lane_371993714,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,371993715,0,7,,way,79.0,79.53,lane_371993715,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993719,0,1,,way,241.0,241.27,lane_371993719,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993720,0,1,,way,125.0,124.84,lane_371993720,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993721,0,2,,way,254.0,253.23,lane_371993721,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993724,0,1,,way,245.0,245.3,lane_371993724,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993727,0,1,,way,102.0,102.07,lane_371993727,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993730,0,2,,way,186.0,185.52,lane_371993730,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,371993733,0,2,,way,105.0,104.36,lane_371993733,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,398515994,0,6,,way,218.0,218.04,lane_398515994,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,412149560,0,4,,way,193.0,192.32,lane_412149560,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,412149625,0,6,,way,156.0,155.38,lane_412149625,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,463509593,0,3,,way,93.0,92.91,lane_463509593,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,469329730,0,2,,way,114.0,114.28,lane_469329730,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Sheo Dan Mal Mokha Marg,,,,,,True,469329732,0,2,{'name:etymology:wikidata': 'Q7494391'},way,566.0,566.27,lane_469329732,Sheo Dan Mal Mokha Marg,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,470345109,0,4,,way,104.0,103.47,lane_470345109,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,470345111,0,3,,way,94.0,93.76,lane_470345111,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,474355979,0,3,,way,18.0,18.21,lane_474355979,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,474355980,0,3,,way,111.0,111.01,lane_474355980,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503491938,0,2,,way,9.0,9.04,lane_503491938,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503491939,0,2,,way,11.0,11.22,lane_503491939,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503491940,0,2,,way,8.0,7.75,lane_503491940,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,503689275,0,6,,way,240.0,240.52,lane_503689275,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503689466,0,2,,way,64.0,64.05,lane_503689466,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Jat-tarodi Road,,,,,,True,503965971,0,9,,way,836.0,832.74,lane_503965971,Jat-tarodi Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,503971145,0,2,,way,8.0,7.78,lane_503971145,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,503971146,0,2,,way,33.0,33.3,lane_503971146,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,503971147,0,3,,way,566.0,566.79,lane_503971147,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503971543,0,2,,way,333.0,331.78,lane_503971543,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503972422,0,2,,way,105.0,105.0,lane_503972422,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503972791,0,2,,way,7.0,7.07,lane_503972791,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503979406,0,2,,way,5.0,5.45,lane_503979406,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503979407,0,2,,way,5.0,4.91,lane_503979407,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503979408,0,2,,way,4.0,4.19,lane_503979408,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,503979409,0,2,,way,7.0,6.94,lane_503979409,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504207594,0,2,,way,98.0,97.42,lane_504207594,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504209108,0,3,,way,73.0,73.29,lane_504209108,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504209109,0,3,,way,156.0,155.71,lane_504209109,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504209110,0,3,,way,163.0,163.28,lane_504209110,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504209111,0,3,{'layer': '1'},way,142.0,142.4,lane_504209111,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504210392,0,2,,way,142.0,141.74,lane_504210392,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504210395,0,2,,way,47.0,46.74,lane_504210395,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504210399,0,3,,way,153.0,152.76,lane_504210399,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504210403,0,2,,way,46.0,46.01,lane_504210403,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504663668,0,5,,way,170.0,169.64,lane_504663668,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504665115,0,3,,way,117.0,116.39,lane_504665115,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504665116,0,4,,way,158.0,158.41,lane_504665116,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504665117,0,4,,way,89.0,89.37,lane_504665117,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504665118,0,3,,way,101.0,100.6,lane_504665118,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504665119,0,3,,way,128.0,127.95,lane_504665119,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504666797,0,2,,way,77.0,76.43,lane_504666797,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504666798,0,2,,way,100.0,99.99,lane_504666798,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504667687,0,3,,way,140.0,139.92,lane_504667687,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504670190,0,3,,way,48.0,47.47,lane_504670190,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504670191,0,3,,way,136.0,135.94,lane_504670191,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,504670192,0,7,{'layer': '1'},way,333.0,333.29,lane_504670192,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,505256806,0,10,,way,337.0,336.66,lane_505256806,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,505256808,0,10,,way,362.0,360.79,lane_505256808,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,505259589,0,2,,way,12.0,11.89,lane_505259589,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,505259590,0,3,,way,34.0,34.33,lane_505259590,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,505274149,0,4,,way,304.0,303.68,lane_505274149,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,505274150,0,3,,way,79.0,79.23,lane_505274150,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,1,,20,,Collectors Colony Road,,,,asphalt,,True,614800730,0,8,{'maxheight': 'default'},way,389.0,389.38,lane_614800730,Collectors Colony Road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,737468985,0,1,,way,77.0,76.69,lane_737468985,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,737511581,0,1,,way,64.0,63.86,lane_737511581,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,738095422,0,1,,way,79.0,78.77,lane_738095422,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,744253206,0,4,,way,184.0,183.8,lane_744253206,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,766186123,0,4,,way,263.0,262.66,lane_766186123,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,779094504,0,5,,way,238.0,237.66,lane_779094504,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,779094518,0,1,,way,32.0,32.08,lane_779094518,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,779094526,0,6,,way,577.0,578.16,lane_779094526,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,879536274,0,2,,way,117.0,116.16,lane_879536274,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438566,0,1,{'source': 'maxar'},way,64.0,64.0,lane_992438566,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438570,0,1,{'source': 'maxar'},way,82.0,81.95,lane_992438570,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438571,0,3,{'source': 'maxar'},way,132.0,131.98,lane_992438571,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438572,0,3,{'source': 'maxar'},way,67.0,66.75,lane_992438572,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438574,0,2,{'source': 'maxar'},way,265.0,264.44,lane_992438574,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438589,0,1,{'source': 'maxar'},way,150.0,149.63,lane_992438589,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438591,0,1,{'source': 'maxar'},way,58.0,57.64,lane_992438591,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438592,0,2,{'source': 'maxar'},way,176.0,176.34,lane_992438592,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438593,0,4,{'source': 'maxar'},way,171.0,170.52,lane_992438593,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438594,0,5,{'source': 'maxar'},way,120.0,119.52,lane_992438594,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438595,0,4,{'source': 'maxar'},way,58.0,57.48,lane_992438595,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438596,0,1,{'source': 'maxar'},way,147.0,146.41,lane_992438596,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438597,0,1,{'source': 'maxar'},way,228.0,228.63,lane_992438597,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438598,0,3,{'source': 'maxar'},way,26.0,26.41,lane_992438598,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438599,0,2,{'source': 'maxar'},way,48.0,47.96,lane_992438599,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438600,0,1,{'source': 'maxar'},way,128.0,128.34,lane_992438600,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438602,0,3,{'source': 'maxar'},way,57.0,56.87,lane_992438602,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438603,0,1,{'source': 'maxar'},way,18.0,17.95,lane_992438603,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438604,0,2,{'source': 'maxar'},way,114.0,113.94,lane_992438604,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438605,0,1,{'source': 'maxar'},way,74.0,73.8,lane_992438605,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438606,0,2,{'source': 'maxar'},way,94.0,94.02,lane_992438606,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438607,0,1,{'source': 'maxar'},way,103.0,103.01,lane_992438607,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438608,0,1,{'source': 'maxar'},way,73.0,73.27,lane_992438608,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438609,0,1,{'source': 'maxar'},way,39.0,38.62,lane_992438609,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992438610,0,2,{'source': 'maxar'},way,125.0,125.11,lane_992438610,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440258,0,2,{'source': 'maxar'},way,151.0,151.33,lane_992440258,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440259,0,3,{'source': 'maxar'},way,241.0,241.63,lane_992440259,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440260,0,2,{'source': 'maxar'},way,52.0,51.42,lane_992440260,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440261,0,2,{'source': 'maxar'},way,88.0,88.32,lane_992440261,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440262,0,1,{'source': 'maxar'},way,65.0,64.97,lane_992440262,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440263,0,1,{'source': 'maxar'},way,9.0,9.08,lane_992440263,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440264,0,1,{'source': 'maxar'},way,218.0,217.66,lane_992440264,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440268,0,1,{'source': 'maxar'},way,84.0,83.8,lane_992440268,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440269,0,2,{'source': 'maxar'},way,247.0,247.47,lane_992440269,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440270,0,1,{'source': 'maxar'},way,47.0,47.11,lane_992440270,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440281,0,1,{'source': 'maxar'},way,138.0,137.8,lane_992440281,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440282,0,2,{'source': 'maxar'},way,223.0,222.35,lane_992440282,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440284,0,2,{'source': 'maxar'},way,55.0,54.59,lane_992440284,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440285,0,3,{'source': 'maxar'},way,38.0,37.9,lane_992440285,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440286,0,1,{'source': 'maxar'},way,42.0,42.54,lane_992440286,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440287,0,1,{'source': 'maxar'},way,21.0,21.44,lane_992440287,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440288,0,1,{'source': 'maxar'},way,107.0,106.33,lane_992440288,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440289,0,1,{'source': 'maxar'},way,60.0,60.14,lane_992440289,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440290,0,1,{'source': 'maxar'},way,21.0,20.62,lane_992440290,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992440291,0,1,,way,181.0,181.14,lane_992440291,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992480258,0,2,{'source': 'maxar'},way,63.0,62.34,lane_992480258,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992480259,0,2,{'source': 'maxar'},way,111.0,110.42,lane_992480259,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992480262,0,2,{'source': 'maxar'},way,213.0,212.59,lane_992480262,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482170,0,1,{'source': 'maxar'},way,99.0,98.55,lane_992482170,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482171,0,1,{'source': 'maxar'},way,112.0,112.47,lane_992482171,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482172,0,4,{'source': 'maxar'},way,53.0,52.78,lane_992482172,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482173,0,1,{'source': 'maxar'},way,152.0,152.57,lane_992482173,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482174,0,2,{'source': 'maxar'},way,218.0,217.46,lane_992482174,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482175,0,2,{'source': 'maxar'},way,176.0,176.3,lane_992482175,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482176,0,1,{'source': 'maxar'},way,61.0,60.93,lane_992482176,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482177,0,1,{'source': 'maxar'},way,39.0,38.5,lane_992482177,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482178,0,2,{'source': 'maxar'},way,64.0,63.89,lane_992482178,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482179,0,1,{'source': 'maxar'},way,29.0,28.93,lane_992482179,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482880,0,2,{'source': 'maxar'},way,155.0,155.14,lane_992482880,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482881,0,3,{'source': 'maxar'},way,183.0,183.04,lane_992482881,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,992482896,0,1,{'source': 'maxar'},way,24.0,24.09,lane_992482896,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,993886184,0,1,{'source': 'maxar'},way,134.0,133.78,lane_993886184,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,993976053,0,1,{'source': 'maxar'},way,50.0,49.81,lane_993976053,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1009539090,0,3,,way,94.0,93.67,lane_1009539090,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1009769119,0,2,,way,89.0,89.57,lane_1009769119,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010142317,0,3,,way,219.0,219.26,lane_1010142317,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010449649,0,3,,way,72.0,71.7,lane_1010449649,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010449841,0,2,,way,55.0,55.22,lane_1010449841,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010449842,0,2,,way,71.0,70.29,lane_1010449842,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010450627,0,2,,way,71.0,71.18,lane_1010450627,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010450628,0,2,,way,72.0,72.08,lane_1010450628,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010451763,0,2,,way,160.0,160.18,lane_1010451763,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010451764,0,2,,way,43.0,43.05,lane_1010451764,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010451765,0,2,,way,44.0,43.69,lane_1010451765,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010451766,0,3,,way,20.0,20.13,lane_1010451766,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010451767,0,3,,way,74.0,73.77,lane_1010451767,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010451768,0,2,,way,46.0,45.4,lane_1010451768,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010453290,0,2,,way,20.0,19.55,lane_1010453290,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010453291,0,2,,way,71.0,70.69,lane_1010453291,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,unclassified,,,,,,,,,,,,True,1010455552,0,3,,way,237.0,237.26,lane_1010455552,Unnamed road,unclassified,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1010849088,0,3,,way,45.0,45.28,lane_1010849088,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1011597418,0,2,,way,66.0,66.08,lane_1011597418,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1012317503,0,1,,way,43.0,42.96,lane_1012317503,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1012317504,0,1,,way,15.0,15.48,lane_1012317504,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1012323813,0,2,,way,129.0,128.94,lane_1012323813,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1012383782,0,1,,way,126.0,126.61,lane_1012383782,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1012640221,0,2,,way,135.0,134.76,lane_1012640221,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,dattaji didodkar marg,,,,,,True,1021075731,0,4,"{'name:en': 'dattaji didodkar marg', 'name:mr': 'दत्ताजी डीडोळकर मार्ग'}",way,102.0,102.21,lane_1021075731,dattaji didodkar marg,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1065046828,0,2,,way,42.0,42.23,lane_1065046828,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1065133656,0,1,,way,251.0,250.23,lane_1065133656,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1065133657,0,1,,way,245.0,244.52,lane_1065133657,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1065133658,0,1,,way,171.0,170.24,lane_1065133658,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1067458289,0,5,,way,404.0,404.42,lane_1067458289,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1076250139,0,2,,way,89.0,88.33,lane_1076250139,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1080518517,0,1,,way,349.0,348.83,lane_1080518517,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1080518518,0,1,,way,320.0,320.14,lane_1080518518,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1080518519,0,1,,way,114.0,113.43,lane_1080518519,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1083197852,0,2,,way,262.0,260.82,lane_1083197852,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1089997053,0,3,,way,1326.0,1328.39,lane_1089997053,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1114900453,0,4,,way,379.0,379.74,lane_1114900453,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Mount Road,no,,,,,True,1114900454,0,3,,way,228.0,227.91,lane_1114900454,Mount Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1116172211,0,2,{'layer': '2'},way,79.0,78.45,lane_1116172211,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1118220650,0,2,,way,626.0,623.98,lane_1118220650,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1118220651,0,2,,way,49.0,48.82,lane_1118220651,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1118220652,0,1,,way,33.0,32.78,lane_1118220652,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1118220653,0,1,,way,42.0,41.64,lane_1118220653,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1118273935,0,2,,way,233.0,232.64,lane_1118273935,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1118273936,0,2,,way,74.0,74.32,lane_1118273936,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1118833499,0,2,,way,79.0,78.52,lane_1118833499,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1118871261,0,1,,way,56.0,56.26,lane_1118871261,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1120297596,0,1,,way,53.0,52.87,lane_1120297596,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1122246120,0,7,,way,169.0,168.94,lane_1122246120,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1123574268,0,1,,way,120.0,119.99,lane_1123574268,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1125334966,0,1,,way,152.0,151.82,lane_1125334966,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1125555233,0,7,,way,813.0,810.08,lane_1125555233,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1126956898,0,1,,way,54.0,54.29,lane_1126956898,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1128732420,0,2,,way,199.0,198.65,lane_1128732420,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1128732422,0,1,,way,146.0,145.52,lane_1128732422,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1128732423,0,1,,way,43.0,43.05,lane_1128732423,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1134779576,0,1,,way,65.0,64.94,lane_1134779576,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1136429051,0,1,,way,33.0,33.43,lane_1136429051,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1141931729,0,2,,way,52.0,52.15,lane_1141931729,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1145038777,0,1,,way,6.0,6.35,lane_1145038777,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1148389667,0,1,,way,289.0,288.11,lane_1148389667,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1153418172,0,2,,way,8.0,8.21,lane_1153418172,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1194193540,0,1,,way,118.0,117.51,lane_1194193540,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1194671174,0,1,,way,25.0,25.22,lane_1194671174,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1195568114,0,1,,way,142.0,141.45,lane_1195568114,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1196256092,0,1,,way,177.0,176.39,lane_1196256092,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1196310652,0,2,,way,107.0,106.22,lane_1196310652,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1196721320,0,1,,way,15.0,15.35,lane_1196721320,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1196985627,0,2,,way,271.0,269.92,lane_1196985627,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1197025024,0,1,,way,9.0,8.66,lane_1197025024,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1198844598,0,1,,way,90.0,89.88,lane_1198844598,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1198916677,0,1,,way,29.0,29.15,lane_1198916677,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1201032264,0,1,,way,130.0,129.78,lane_1201032264,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1216171256,0,1,{'source': 'maxar'},way,64.0,64.51,lane_1216171256,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1216171257,0,1,,way,191.0,190.55,lane_1216171257,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1218481969,0,2,,way,109.0,109.19,lane_1218481969,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225578931,0,2,,way,234.0,233.77,lane_1225578931,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225579040,0,1,,way,38.0,37.73,lane_1225579040,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225579270,0,1,,way,62.0,61.39,lane_1225579270,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225579564,0,3,,way,66.0,66.56,lane_1225579564,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225579876,0,1,,way,33.0,33.09,lane_1225579876,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225580448,0,1,,way,52.0,51.94,lane_1225580448,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1225582310,0,1,,way,69.0,68.34,lane_1225582310,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1232425078,0,1,,way,70.0,70.39,lane_1232425078,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,unclassified,,,,,,,,,,,,True,1241305135,0,1,,way,40.0,39.71,lane_1241305135,Unnamed road,unclassified,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1241305403,0,1,,way,90.0,90.17,lane_1241305403,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,paved,,True,1241318880,0,1,,way,121.0,120.55,lane_1241318880,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1241320389,0,6,,way,613.0,614.09,lane_1241320389,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1242956481,0,1,,way,17.0,17.1,lane_1242956481,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1251059199,0,1,,way,61.0,60.78,lane_1251059199,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,paved,,True,1251083891,0,1,,way,51.0,50.78,lane_1251083891,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,paved,,True,1251084238,0,1,,way,49.0,48.72,lane_1251084238,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1253231178,0,1,,way,90.0,89.58,lane_1253231178,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1261422034,0,1,,way,43.0,43.28,lane_1261422034,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274362820,0,1,,way,24.0,23.67,lane_1274362820,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274362843,0,1,,way,218.0,218.52,lane_1274362843,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274362844,0,1,,way,134.0,133.61,lane_1274362844,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274362845,0,1,,way,41.0,40.38,lane_1274362845,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Jat-tarodi Road,,,,,,True,1274459586,0,2,,way,346.0,344.27,lane_1274459586,Jat-tarodi Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,yes,,tertiary,,,,,,Jat-tarodi Road,,,,,,True,1274459587,0,1,{'layer': '1'},way,32.0,32.27,lane_1274459587,Jat-tarodi Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274606616,0,2,,way,116.0,116.21,lane_1274606616,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274606617,0,1,,way,57.0,57.19,lane_1274606617,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1274614959,0,1,,way,105.0,104.27,lane_1274614959,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283577559,0,1,,way,147.0,146.34,lane_1283577559,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283577560,0,1,,way,59.0,59.53,lane_1283577560,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,unclassified,,,,,,,,,,,,True,1283577561,0,1,,way,50.0,49.7,lane_1283577561,Unnamed road,unclassified,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,unclassified,,,,,,,,,,,,True,1283577562,0,1,,way,49.0,48.77,lane_1283577562,Unnamed road,unclassified,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283581843,0,1,,way,121.0,121.02,lane_1283581843,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,unclassified,,,,,,,,,,,,True,1283614360,0,1,,way,124.0,123.62,lane_1283614360,Unnamed road,unclassified,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283846445,0,1,,way,58.0,57.92,lane_1283846445,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283848227,0,1,,way,4.0,3.87,lane_1283848227,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283852039,0,1,,way,20.0,19.8,lane_1283852039,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1283852040,0,1,,way,21.0,21.29,lane_1283852040,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1288235417,0,1,,way,18.0,17.58,lane_1288235417,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1288235418,0,1,{'layer': '-1'},way,150.0,149.25,lane_1288235418,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1288235419,0,1,{'source': 'maxar'},way,49.0,49.55,lane_1288235419,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1295973545,0,1,,way,68.0,68.0,lane_1295973545,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1295973546,0,2,,way,15.0,15.5,lane_1295973546,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Mount Road,yes,,,,,True,1296550467,0,1,,way,20.0,20.33,lane_1296550467,Mount Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Mount Road,yes,,,,,True,1296550468,0,1,,way,20.0,19.92,lane_1296550468,Mount Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1296566150,0,1,,way,203.0,202.28,lane_1296566150,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1296566151,0,2,,way,137.0,136.92,lane_1296566151,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1296566152,0,1,,way,139.0,139.02,lane_1296566152,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Jat-tarodi Road,,,,,,True,1296566153,0,1,,way,197.0,195.86,lane_1296566153,Jat-tarodi Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1296566155,0,2,,way,474.0,472.37,lane_1296566155,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1298751545,0,2,,way,462.0,462.41,lane_1298751545,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1298763927,0,2,,way,14.0,14.44,lane_1298763927,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1298775311,0,2,{'source': 'maxar'},way,99.0,99.11,lane_1298775311,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1303818977,0,1,,way,28.0,28.26,lane_1303818977,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1303837001,0,1,,way,35.0,35.16,lane_1303837001,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304620670,0,1,,way,51.0,51.2,lane_1304620670,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304820020,0,1,,way,409.0,409.44,lane_1304820020,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,yes,,,,,True,1304820021,0,1,,way,148.0,147.86,lane_1304820021,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,yes,,,,,True,1304820022,0,1,,way,148.0,147.51,lane_1304820022,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304824935,0,1,,way,43.0,43.29,lane_1304824935,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304970169,0,1,,way,17.0,17.07,lane_1304970169,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304970246,0,1,,way,148.0,148.39,lane_1304970246,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304972251,0,1,,way,25.0,24.57,lane_1304972251,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304972252,0,1,,way,53.0,53.11,lane_1304972252,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304974319,0,1,,way,30.0,29.66,lane_1304974319,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304974501,0,1,,way,45.0,45.13,lane_1304974501,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1304978529,0,1,,way,79.0,78.58,lane_1304978529,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1305361103,0,1,,way,44.0,43.93,lane_1305361103,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1305361104,0,1,,way,47.0,46.9,lane_1305361104,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1345173948,0,1,,way,51.0,51.18,lane_1345173948,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632764,0,1,,way,146.0,145.02,lane_1354632764,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1354632765,0,2,,way,27.0,27.16,lane_1354632765,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632768,0,1,,way,260.0,258.88,lane_1354632768,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,1354632770,0,2,,way,593.0,590.13,lane_1354632770,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,1354632771,0,1,,way,235.0,233.75,lane_1354632771,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,yes,,tertiary,,,,,,Red Cross Road,yes,,,,,True,1354632772,0,1,,way,15.0,14.6,lane_1354632772,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,1354632773,0,2,,way,467.0,465.06,lane_1354632773,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,yes,,tertiary,,,,,,Red Cross Road,yes,,,,,True,1354632774,0,1,,way,14.0,13.63,lane_1354632774,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632775,0,1,,way,234.0,233.4,lane_1354632775,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,yes,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632776,0,1,,way,38.0,38.07,lane_1354632776,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632777,0,1,,way,127.0,126.59,lane_1354632777,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+permissive,,yes,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632778,0,1,,way,38.0,37.74,lane_1354632778,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1354632779,0,2,,way,10.0,10.4,lane_1354632779,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1354632780,0,1,,way,67.0,66.61,lane_1354632780,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,2,,,,,yes,,,asphalt,,True,1354632781,0,2,,way,56.0,55.84,lane_1354632781,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632784,0,1,,way,9.0,9.23,lane_1354632784,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632785,0,1,,way,8.0,8.41,lane_1354632785,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632786,0,2,,way,470.0,467.72,lane_1354632786,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1354632787,0,1,,way,12.0,12.44,lane_1354632787,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1354632788,0,1,,way,71.0,71.33,lane_1354632788,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Red Cross Road,yes,,,,,True,1354632789,0,1,,way,128.0,127.25,lane_1354632789,Red Cross Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1354632790,0,1,,way,46.0,45.52,lane_1354632790,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1354632791,0,1,,way,8.0,8.42,lane_1354632791,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1354632792,0,1,,way,37.0,37.3,lane_1354632792,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1354632793,0,1,,way,8.0,7.95,lane_1354632793,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,yes,,,,,True,1354642046,0,1,,way,58.0,58.25,lane_1354642046,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,yes,,,,,True,1354642047,0,1,,way,58.0,58.23,lane_1354642047,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1355142985,0,1,,way,11.0,10.79,lane_1355142985,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1361405047,0,1,,way,101.0,101.08,lane_1361405047,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1363065428,0,1,,way,23.0,22.74,lane_1363065428,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,unpaved,,True,1363559470,0,1,,way,67.0,66.96,lane_1363559470,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1363559471,0,1,,way,61.0,61.2,lane_1363559471,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1363559472,0,1,,way,73.0,73.12,lane_1363559472,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1363559473,0,1,,way,108.0,108.04,lane_1363559473,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1363559475,0,1,,way,126.0,125.44,lane_1363559475,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1363559476,0,1,,way,32.0,31.83,lane_1363559476,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1364938254,0,2,,way,8.0,8.38,lane_1364938254,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1391351145,0,1,,way,54.0,54.34,lane_1391351145,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,residential,,,,,,,,,,,,True,1476481953,0,1,,way,11.0,11.37,lane_1476481953,Unnamed road,residential,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,yes,,yes,tertiary,,2,,,,Great Nag Road,yes,,,,,True,1547570257,0,1,,way,398.0,399.03,lane_1547570257,Great Nag Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,yes,,yes,tertiary,,2,,,,Great Nag Road,yes,,,,,True,1547570258,0,1,,way,140.0,140.52,lane_1547570258,Great Nag Road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1577060860,0,1,,way,35.0,35.47,lane_1577060860,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1577060861,0,1,,way,31.0,31.54,lane_1577060861,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1577060862,0,1,,way,39.0,38.88,lane_1577060862,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1577060863,0,1,,way,38.0,37.79,lane_1577060863,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,,,,,,True,1577060864,0,1,,way,469.0,469.43,lane_1577060864,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,yes,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1577088238,0,1,{'layer': '1'},way,20.0,20.26,lane_1577088238,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,Maharajbagh road,yes,,,,,True,1577088239,0,1,,way,148.0,147.13,lane_1577088239,Maharajbagh road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap
+,,,,tertiary,,,,,,,yes,,,,,True,1577088240,0,1,,way,10.0,9.69,lane_1577088240,Unnamed road,tertiary,unknown,unverified,unknown,,unknown,not_available,,OpenStreetMap

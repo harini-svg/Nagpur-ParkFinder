@@ -1,0 +1,11 @@
+parking_id,amenity,parking_type,access,parking_status,nearest_road_name,nearest_road_type,distance_metres,proximity
+3937817699,parking_space,,unknown,legal_status_unknown,,tertiary,111.36,not_associated
+1225840506,parking,,unknown,legal_status_unknown,,tertiary,55.15,not_associated
+1242956545,parking_space,,unknown,legal_status_unknown,,residential,18.77,close_candidate
+1251505028,parking,,unknown,legal_status_unknown,Jat-tarodi Road,tertiary,78.46,not_associated
+1259656572,parking,,unknown,legal_status_unknown,,residential,111.97,not_associated
+1265412240,parking,,private,private,,residential,122.52,not_associated
+1270373616,parking,,unknown,legal_status_unknown,,residential,25.06,nearby_not_confirmed
+1274369299,parking,,unknown,legal_status_unknown,,tertiary,62.68,not_associated
+1283616552,parking,lane,yes,mapped_lane_access_yes,,tertiary,27.16,nearby_not_confirmed
+1311698052,parking,,unknown,legal_status_unknown,,residential,103.35,not_associated
