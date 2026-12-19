@@ -74,7 +74,6 @@ function MapControls() {
   );
 }
 
-// Automatically zoom to the selected lane.
 function FocusSelectedLane({ laneData, selectedLane }) {
   const map = useMap();
 
@@ -1001,9 +1000,8 @@ export default function App() {
   const [duration, setDuration] = useState("30");
   const [selectedLane, setSelectedLane] = useState("");
   const [availabilityByLane, setAvailabilityByLane] = useState({});
+  const [laneIds, setLaneIds] = useState([]);
   const [loadingAvailability, setLoadingAvailability] = useState(false);
-
-  const laneIds = Object.keys(availabilityByLane).sort();
 
   const refreshAvailability = useCallback(async () => {
     setLoadingAvailability(true);
@@ -1020,16 +1018,26 @@ export default function App() {
 
       const data = await response.json();
       const availabilityMap = {};
+      const ids = [];
 
       for (const lane of data.lanes || []) {
-        availabilityMap[lane.lane_id] = lane.availability;
+        if (lane?.lane_id) {
+          const id = String(lane.lane_id);
+          ids.push(id);
+          availabilityMap[id] = lane.availability ?? {
+            status: "unknown",
+            message: "No recent parking reports available.",
+            recent_reports: 0,
+            confidence: "none",
+            availability_percentage: null,
+          };
+        }
       }
 
+      setLaneIds([...new Set(ids)].sort());
       setAvailabilityByLane(availabilityMap);
 
-      console.log(
-        `Loaded availability for ${data.total_lanes} lanes.`
-      );
+      console.log(`Loaded lane IDs: ${ids.length}`);
     } catch (error) {
       console.error("Availability loading failed:", error);
     } finally {
