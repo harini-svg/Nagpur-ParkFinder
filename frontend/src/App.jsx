@@ -1,4 +1,3 @@
-
 import { useEffect, useState, useCallback } from "react";
 import {
   MapContainer,
@@ -30,7 +29,7 @@ import {
 import "leaflet/dist/leaflet.css";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://nagpur-parkfinder-api.onrender.com";
 const GEOJSON_URL = "/data/sitabuldi_lane_inventory.geojson";
 const NAGPUR_CENTER = [21.1343, 79.0811];
 
