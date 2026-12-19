@@ -25,7 +25,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        "https://nagpur-park-finder.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -457,14 +458,14 @@ def lane_prediction(lane_id: str):
     with get_connection() as connection:
 
         rows = connection.execute(
-    """
-    SELECT status, created_at
-    FROM parking_reports
-    WHERE lane_id = ?
-    ORDER BY created_at DESC
-    """,
-    (lane_id,)
-).fetchall()
+            """
+            SELECT status, created_at
+            FROM parking_reports
+            WHERE lane_id = ?
+            ORDER BY created_at DESC
+            """,
+            (lane_id,)
+        ).fetchall()
 
     prediction = predict_availability(
         [dict(row) for row in rows]
